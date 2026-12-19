@@ -1,0 +1,24 @@
+name: FuXiJiaoShi
+options:
+  bundleIdPrefix: com.qiuyang
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  FuXiJiaoShi:
+    type: application
+    platform: iOS
+    sources:
+      - FuXiJiaoShi
+    info:
+      path: FuXiJiaoShi/Info.plist
+      properties:
+        CFBundleDisplayName: 复习教室
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.qiuyang.fuxijiaoshi
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
